@@ -1,2 +1,3 @@
 include example.py test_tools.py
 include banner.png BANNER-NOTICE.txt
+include API.md cases.json test_api.py
