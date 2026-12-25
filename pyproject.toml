@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "farlook-semantic-kernel"
+version = "0.1.0"
+description = "Farlook web search and extraction for Semantic Kernel"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["farlook-sdk>=0.2,<0.3", "semantic-kernel>=1.48,<2"]
+
+authors = [{name = "Farlook"}]
+keywords = ["farlook", "semantic-kernel", "web-search", "markdown", "web-archive"]
+
+[project.urls]
+Homepage = "https://farlook.dev"
+Documentation = "https://farlook.dev/docs/sdks"
+
+[tool.setuptools]
+py-modules = ["farlook_semantic_kernel"]

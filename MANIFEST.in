@@ -1,0 +1,2 @@
+include example.py test_tools.py
+include banner.png BANNER-NOTICE.txt
