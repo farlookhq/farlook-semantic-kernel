@@ -10,10 +10,10 @@
 
 ## Install
 
-Register `FarlookPlugin` for live pages and `FarlookArchive` for stored captures. Install the release in a Python 3.12+ environment:
+Register `FarlookPlugin` for live pages and `FarlookArchive` for stored captures. Install [the package from PyPI](https://pypi.org/project/farlook-semantic-kernel/) in a Python 3.12+ environment:
 
 ```bash
-python -m pip install https://github.com/farlookhq/farlook-semantic-kernel/releases/download/v0.1.0/farlook_semantic_kernel-0.1.0-py3-none-any.whl
+python -m pip install farlook-semantic-kernel
 ```
 
 For the example, set `FARLOOK_API_KEY` in your
