@@ -5,7 +5,7 @@
 <p align="center">Call web search and page history by plugin name in Semantic Kernel.</p>
 
 <p align="center">
-  <strong>Python 3.12+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-semantic-kernel/blob/master/API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>Python 3.12+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-semantic-kernel/blob/master/API.md">27 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Install
@@ -52,7 +52,7 @@ asyncio.run(main())
 
 ## Web tools
 
-Use `farlook_semantic_kernel_api` for [all 21 operations](https://github.com/farlookhq/farlook-semantic-kernel/blob/master/API.md). Register `FarlookAPI` as a separate kernel plugin. The compact interface below keeps responses short.
+Use `farlook_semantic_kernel_api` for [all 27 operations](https://github.com/farlookhq/farlook-semantic-kernel/blob/master/API.md). Register `FarlookAPI` as a separate kernel plugin. The compact interface below keeps responses short.
 
 | Tool | Returns | Scope |
 | :--- | :--- | :--- |
